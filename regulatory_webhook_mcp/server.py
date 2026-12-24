@@ -6,7 +6,7 @@ Regulatory Update Webhook — MEOK AI Labs. Monitor regulatory changes, notify s
 
 import sys, os
 
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json, os, hashlib, time, requests
 from datetime import datetime, timezone
